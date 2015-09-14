@@ -33,10 +33,10 @@ Vaatimus/Syy: Halutaanko, että tiketti voidaan tuhota kun sitä muokataan
 Alkutilanne (Pre-sate): Käyttäjät ovat kirjautuneena guest-käyttäjinä jaettuun contriboardiin
 
 Testiaskeleet:
-1. Minni hiiri luo taulun
-2. Minni hiiri aloittaa taulun muokkauksen
-3. Mikki hiiri avaa taulun ja painaa delete -nappia
-4. ?profit?
+1. Minni hiiri luo taulun  
+2. Minni hiiri aloittaa taulun muokkauksen  
+3. Mikki hiiri avaa taulun ja painaa delete -nappia  
+4. ?profit?  
 
 Testin lopputilanne (End-State):
 1. Käyttäjä saa indikaation, että poistaminen ei onnistu
