@@ -56,3 +56,7 @@ Alkutilanne: Käyttäjä on saanut jaetun linkin ja on login ruudussa
 Testiaskeleet:
 1. Tarzan ja Jane valmistautuvat syöttämään saman käyttäjätunnuksen
 2. Molemmat painavat Log in as guest -nappia samanaikaisesti
+
+Testin lopputilanne:
+1.Molemmat käyttäjän pääsevät kirjautumaan palveluun samalla käyttäjänimellä
+2.Jotain odottamatonta tapahtuu
