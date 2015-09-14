@@ -4,6 +4,6 @@ Matti Järvensivu H4102
 Jussi Heikkinen H4214  
 Juha Puskala  
 Tuomas Kyttä  
-Joonas Katainen  
+Joonas Katainen H3248  
 
 
