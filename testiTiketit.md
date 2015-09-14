@@ -1,7 +1,7 @@
 Riskipohjainen?
 Testitapaus ID : HHS001
 
-Testitapauksen suunnittelija: Nuuska Muikkunen
+Testitapauksen suunnittelija: Nuuska Muikkunen  
 Date : 15.09.2015
 Testin kuvaus(Topic): Pystyykö luomaan käyttäjän jolla ei voi kirjautua.
 
